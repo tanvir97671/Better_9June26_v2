@@ -1,0 +1,527 @@
+{
+  "downloadable_count": 4,
+  "generated_at_utc": "2026-06-08T21:28:08.822070+00:00",
+  "links": [
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://aerpaw.org/experiments/datasets/",
+      "text": "datadryad.org",
+      "url": "http://datadryad.org/"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://aerpaw.org/experiments/datasets/",
+      "text": "Dataset-7: 3D Antenna Radiation Pattern Measurement",
+      "url": "https://aerpaw.org/dataset/3d-antenna-radiation-pattern-measurement/"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://aerpaw.org/experiments/datasets/",
+      "text": "Dataset-18: Ericsson 5G NSA network RF and throughput measurements on AERPAW network",
+      "url": "https://aerpaw.org/dataset/aerpaw-ericsson-5g-uav-experiment/"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://aerpaw.org/experiments/datasets/",
+      "text": "Dataset-11: Propagation Data from AERPAW Find-a-Rover (AFAR) Challenge in December 2023",
+      "url": "https://aerpaw.org/dataset/aerpaw-find-a-rover-afar-challenge-in-december-2023/"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://aerpaw.org/experiments/datasets/",
+      "text": "Dataset-14: AERPAW helikite spectrum measurements at Lake Wheeler site in August 2024",
+      "url": "https://aerpaw.org/dataset/aerpaw-helikite-spectrum-measurements-at-lake-wheeler-site-in-august-2024/"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://aerpaw.org/experiments/datasets/",
+      "text": "Dataset-13: AERPAW helikite spectrum measurements at Packapalooza Festival in August 2024",
+      "url": "https://aerpaw.org/dataset/aerpaw-helikite-spectrum-measurements-at-packapalooza-festival-in-aug-2024/"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://aerpaw.org/experiments/datasets/",
+      "text": "Dataset-15: AERPAW RF Sensor Measurements with UAV July 2024",
+      "url": "https://aerpaw.org/dataset/aerpaw-rf-sensor-measurements-with-uav-july-2024/"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://aerpaw.org/dataset-type/i-q-dataset/",
+      "text": "Dataset-3: April 2022: LTE I/Q Measurements at Multiple UAV Heights",
+      "url": "https://aerpaw.org/dataset/april-2022-lte-i-q-measurements-at-multiple-uav-heights/"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://aerpaw.org/experiments/datasets/",
+      "text": "Dataset-6: AERPAW helikite spectrum measurements at Packapalooza Festival in August 2022",
+      "url": "https://aerpaw.org/dataset/august-2022-helikite-spectrum-measurements-packapalooza/"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://aerpaw.org/experiments/datasets/",
+      "text": "Dataset-10: AERPAW helikite spectrum measurements at Packapalooza Festival in August 2023",
+      "url": "https://aerpaw.org/dataset/august-2023-helikite-spectrum-measurements-packapalooza/"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://aerpaw.org/experiments/datasets/",
+      "text": "Dataset-2: CARDINAL RF (CARDRF): An Outdoor UAV/UAS/DRONE RF Signals with Bluetooth and WiFi Signals Dataset",
+      "url": "https://aerpaw.org/dataset/cardinal-rf-cardrf-an-outdoor-uav-uas-drone-rf-signals-with-bluetooth-and-wifi-signals-dataset/"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://aerpaw.org/experiments/datasets/",
+      "text": "Dataset-22: Android-based 4G LTE Measurements for Semi-Circular UAV Trajectory around a Private AERPAW Base Station",
+      "url": "https://aerpaw.org/dataset/dataset-22-android-based-4g-lte-measurements-for-semi-circular-uav-trajectory-around-a-private-aerpaw-base-station/"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://aerpaw.org/experiments/datasets/",
+      "text": "Dataset-23: Android-based 4G LTE, 5G NR, and Throughput Measurements for Two Sweeps of a UAV near a Private AERPAW Base Station",
+      "url": "https://aerpaw.org/dataset/dataset-23-android-based-4g-lte-5g-nr-and-throughput-measurements-for-two-sweeps-of-a-uav-near-a-private-aerpaw-base-station/"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://aerpaw.org/experiments/datasets/",
+      "text": "Dataset-24: Detailed Cellular and Throughput Measurements for Horizontal Sweeps of a UAV across a Private AERPAW Base Station, using Keysight Nemo and PawPrints",
+      "url": "https://aerpaw.org/dataset/dataset-24-android-based-4g-lte-measurements-for-semi-circular-uav-trajectory-around-a-private-aerpaw-base-station/"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://aerpaw.org/experiments/datasets/",
+      "text": "Dataset-25: Android-based Public 4G LTE Measurements from a Tethered Helikite",
+      "url": "https://aerpaw.org/dataset/dataset-25-android-based-public-4g-lte-measurements-from-a-tethered-helikite/"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://aerpaw.org/experiments/datasets/",
+      "text": "Dataset-27: AERPAW helikite spectrum measurements at Packapalooza Festival in August 2025",
+      "url": "https://aerpaw.org/dataset/dataset-27-aerpaw-helikite-spectrum-measurements-at-packapalooza-festival-in-august-2025/"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://aerpaw.org/experiments/datasets/",
+      "text": "Dataset-29: Air Corridors Emulation",
+      "url": "https://aerpaw.org/dataset/dataset-29-air-corridors-emulation/"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://aerpaw.org/experiments/datasets/",
+      "text": "Dataset-30:  UAV-Based Wireless USRP and LoRa Measurements from AERPAW Autonomous Data Mule (AADM) Challenge in Digital Twin and Real-World Environments",
+      "url": "https://aerpaw.org/dataset/dataset-30-uav-based-wireless-usrp-and-lora-measurements-from-aerpaw-autonomous-data-mule-aadm-challenge-in-digital-twin-and-real-world-environments/"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://aerpaw.org/experiments/datasets/",
+      "text": "Dataset-1: Drone Remote Controller RF Signal Dataset",
+      "url": "https://aerpaw.org/dataset/drone-remote-controller-rf-signal-dataset/"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://aerpaw.org/experiments/datasets/",
+      "text": "Dataset-8: Experimental Study of Outdoor UAV Localization and Tracking Using Passive RF Sensing",
+      "url": "https://aerpaw.org/dataset/experimental-study-of-outdoor-uav-localization-and-tracking-using-passive-rf-sensing/"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://aerpaw.org/experiments/datasets/",
+      "text": "Dataset-5: February 2022: CC1, CC2, LW1 Spectrum Measurements",
+      "url": "https://aerpaw.org/dataset/february-2022-cc1-cc2-lw1-spectrum-measurements/"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://aerpaw.org/experiments/datasets/",
+      "text": "Dataset-17: FlyPaw: Optimized route planning for scientific UAV missions",
+      "url": "https://aerpaw.org/dataset/flypaw-optimized-route-planning-for-scientific-uav-missions/"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://aerpaw.org/dataset-type/i-q-dataset/",
+      "text": "Dataset-19: AERPAW Air-to-ground channel sounding and multipath measurement with a UAV",
+      "url": "https://aerpaw.org/dataset/gnu-radio-based-air-to-ground-channel-sounding-data/"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://aerpaw.org/dataset-type/i-q-dataset/",
+      "text": "Dataset-9: IQ Data for a given TX-RX beam index pair for link-level analysis in the 60 GHZ band",
+      "url": "https://aerpaw.org/dataset/iq-data-for-a-given-tx-rx-beam-index-pair-for-link-level-analysis-in-the-60-ghz-band-updating/"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://aerpaw.org/experiments/datasets/",
+      "text": "Dataset-16: LoRaWAN gateway performance and vehicle tracking data",
+      "url": "https://aerpaw.org/dataset/lorawan-gateway-performance-and-vehicle-tracking-data/"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://aerpaw.org/experiments/datasets/",
+      "text": "Dataset-20: LTE and WiFi Indoor/Outdoor Signal Strength Dataset from NC State Campus",
+      "url": "https://aerpaw.org/dataset/lte-and-wifi-nc-state-campus-indoor-outdoor-signal-strength-dataset/"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://aerpaw.org/experiments/datasets/",
+      "text": "Dataset-4: AERPAW helikite spectrum measurements at Lake Wheeler site in May 2022",
+      "url": "https://aerpaw.org/dataset/may-2022-helikite-spectrum-measurements/"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://aerpaw.org/experiments/datasets/",
+      "text": "Dataset-28: Multi-Modal RF Sensor and Radar Dataset for UAV Tracking",
+      "url": "https://aerpaw.org/dataset/multi-modal-rf-sensor-and-radar-dataset-for-uav-tracking/"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://aerpaw.org/dataset-type/i-q-dataset/",
+      "text": "Dataset-12: Rural air-to-ground channel measurements at 3.3 GHz at varying altitudes, signal bandwidths, locations",
+      "url": "https://aerpaw.org/dataset/uav-based-signal-data-collected-at-varying-altitudes-and-sampling-rates-for-wireless-communication-studies/"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://aerpaw.org/dataset-type/i-q-dataset/",
+      "text": "Datasets",
+      "url": "https://aerpaw.org/experiments/datasets/"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://datadryad.org/dataset/doi:10.5061/dryad.2z34tmpvv?public=true",
+      "text": "Latest news",
+      "url": "https://blog.datadryad.org/"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://datadryad.org/dataset/doi:10.5061/dryad.2z34tmpvv?public=true",
+      "text": "Subscribe",
+      "url": "https://blog.datadryad.org/about/subscribe"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://datadryad.org/dataset/doi:10.5061/dryad.2z34tmpvv?public=true",
+      "text": "Jobs & opportunities",
+      "url": "https://blog.datadryad.org/jobs"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://datadryad.org/dataset/doi:10.5061/dryad.2z34tmpvv?public=true",
+      "text": "",
+      "url": "https://bsky.app/intent/compose?text=Dryad+dataset%3A+AERPAW+UAV-based+signal+data+collected+at+varying+altitudes+and+sampling+rates+for+wireless+communication+studies%0Ahttps://datadryad.org%2Fdataset%2Fdoi%3A10.5061%2Fdryad.2z34tmpvv"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://datadryad.org/dataset/doi:10.5061/dryad.2z34tmpvv?public=true",
+      "text": "",
+      "url": "https://datadryad.org/"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://datadryad.org/dataset/doi:10.5061/dryad.2z34tmpvv?public=true",
+      "text": "Who we are",
+      "url": "https://datadryad.org/about"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://datadryad.org/dataset/doi:10.5061/dryad.2z34tmpvv?public=true",
+      "text": "Accessibility",
+      "url": "https://datadryad.org/accessibility"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://aerpaw.org/dataset/dataset-30-uav-based-wireless-usrp-and-lora-measurements-from-aerpaw-autonomous-data-mule-aadm-challenge-in-digital-twin-and-real-world-environments/",
+      "text": "link",
+      "url": "https://datadryad.org/dataset/doi:10.5061/dryad.7d7wm3898?public=true"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://aerpaw.org/dataset/gnu-radio-based-air-to-ground-channel-sounding-data/",
+      "text": "link",
+      "url": "https://datadryad.org/dataset/doi:10.5061/dryad.7h44j105p"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://aerpaw.org/dataset/dataset-25-android-based-public-4g-lte-measurements-from-a-tethered-helikite/",
+      "text": "Dryad",
+      "url": "https://datadryad.org/dataset/doi:10.5061/dryad.r7sqv9sr3"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://aerpaw.org/dataset/dataset-27-aerpaw-helikite-spectrum-measurements-at-packapalooza-festival-in-august-2025/",
+      "text": "Dryad",
+      "url": "https://datadryad.org/dataset/doi:10.5061/dryad.tb2rbp0fw?public=true"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://aerpaw.org/dataset/aerpaw-rf-sensor-measurements-with-uav-july-2024/",
+      "text": "[Dryad",
+      "url": "https://datadryad.org/dataset/doi:10.5061/dryad.vq83bk44h"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://aerpaw.org/dataset/aerpaw-ericsson-5g-uav-experiment/",
+      "text": "Dryad",
+      "url": "https://datadryad.org/dataset/doi:10.5061/dryad.wh70rxx06"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://datadryad.org/dataset/doi:10.5061/dryad.2z34tmpvv?public=true",
+      "text": "Get help",
+      "url": "https://datadryad.org/help"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://datadryad.org/dataset/doi:10.5061/dryad.2z34tmpvv?public=true",
+      "text": "Partner with us",
+      "url": "https://datadryad.org/join_us"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://datadryad.org/dataset/doi:10.5061/dryad.2z34tmpvv?public=true",
+      "text": "What we do",
+      "url": "https://datadryad.org/mission"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://datadryad.org/dataset/doi:10.5061/dryad.2z34tmpvv?public=true",
+      "text": "Partner terms",
+      "url": "https://datadryad.org/partner_terms"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://datadryad.org/dataset/doi:10.5061/dryad.2z34tmpvv?public=true",
+      "text": "Explore",
+      "url": "https://datadryad.org/pots"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://datadryad.org/dataset/doi:10.5061/dryad.2z34tmpvv?public=true",
+      "text": "Login",
+      "url": "https://datadryad.org/sessions/choose_login"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://aerpaw.org/dataset/flypaw-optimized-route-planning-for-scientific-uav-missions/",
+      "text": "Dryad",
+      "url": "https://datadryad.org/stash/dataset/doi:10.5061/dryad.0gb5mkm8d"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://aerpaw.org/dataset/aerpaw-helikite-spectrum-measurements-at-packapalooza-festival-in-aug-2024/",
+      "text": "Dryad",
+      "url": "https://datadryad.org/stash/dataset/doi:10.5061/dryad.0zpc8676n?public=true"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://aerpaw.org/dataset/aerpaw-find-a-rover-afar-challenge-in-december-2023/",
+      "text": "Dryad",
+      "url": "https://datadryad.org/stash/dataset/doi:10.5061/dryad.18931zd4g"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://aerpaw.org/dataset/uav-based-signal-data-collected-at-varying-altitudes-and-sampling-rates-for-wireless-communication-studies/",
+      "text": "Dryad",
+      "url": "https://datadryad.org/stash/dataset/doi:10.5061/dryad.2z34tmpvv?public=true"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://aerpaw.org/dataset/august-2023-helikite-spectrum-measurements-packapalooza/",
+      "text": "Dryad",
+      "url": "https://datadryad.org/stash/dataset/doi:10.5061/dryad.mw6m9063f"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://aerpaw.org/dataset/aerpaw-helikite-spectrum-measurements-at-lake-wheeler-site-in-august-2024/",
+      "text": "Dryad",
+      "url": "https://datadryad.org/stash/dataset/doi:10.5061/dryad.pk0p2ngz8"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://aerpaw.org/dataset/lorawan-gateway-performance-and-vehicle-tracking-data/",
+      "text": "Dryad",
+      "url": "https://datadryad.org/stash/dataset/doi:10.5061/dryad.w0vt4b939?public=true"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://datadryad.org/dataset/doi:10.5061/dryad.2z34tmpvv?public=true",
+      "text": "Support us",
+      "url": "https://datadryad.org/support_us"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://datadryad.org/dataset/doi:10.5061/dryad.2z34tmpvv?public=true",
+      "text": "https://doi.org/10.5061/dryad.2z34tmpvv",
+      "url": "https://doi.org/10.5061/dryad.2z34tmpvv"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://datadryad.org/dataset/doi:10.5061/dryad.2z34tmpvv?public=true",
+      "text": "",
+      "url": "https://mastodonshare.com/?url=https://datadryad.org%2Fdataset%2Fdoi%3A10.5061%2Fdryad.2z34tmpvv&text=Dryad+dataset%3A+AERPAW+UAV-based+signal+data+collected+at+varying+altitudes+and+sampling+rates+for+wireless+communication+studies"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://datadryad.org/dataset/doi:10.5061/dryad.2z34tmpvv?public=true",
+      "text": "",
+      "url": "https://www.facebook.com/sharer/sharer.php?u=https://datadryad.org%2Fdataset%2Fdoi%3A10.5061%2Fdryad.2z34tmpvv"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://datadryad.org/dataset/doi:10.5061/dryad.2z34tmpvv?public=true",
+      "text": "",
+      "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://datadryad.org%2Fdataset%2Fdoi%3A10.5061%2Fdryad.2z34tmpvv"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://datadryad.org/dataset/doi:10.5061/dryad.2z34tmpvv?public=true",
+      "text": "",
+      "url": "https://www.reddit.com/submit?url=https://datadryad.org%2Fdataset%2Fdoi%3A10.5061%2Fdryad.2z34tmpvv&title=Dryad+dataset%3A+AERPAW+UAV-based+signal+data+collected+at+varying+altitudes+and+sampling+rates+for+wireless+communication+studies"
+    },
+    {
+      "kind": "excluded_page",
+      "reason": "excluded_from_main_measured_experiments",
+      "source_page": "https://aerpaw.org/experiments/datasets/",
+      "text": "Dataset 21: UAV Ray Tracing Simulations with 5 Towers at Lake Wheeler",
+      "url": "https://aerpaw.org/dataset/dataset-21-uav-ray-tracing-simulations-with-5-towers-at-lake-wheeler/"
+    },
+    {
+      "kind": "excluded_page",
+      "reason": "excluded_from_main_measured_experiments",
+      "source_page": "https://aerpaw.org/experiments/datasets/",
+      "text": "Dataset-26: Matlab Simulation Scripts and Associated Datasets for AERPAW Lake Wheeler Emulation Environment",
+      "url": "https://aerpaw.org/dataset/dataset-25-matlab-simulation-scripts-and-associated-datasets-for-aerpaw-lake-wheeler-emulation-environment/"
+    },
+    {
+      "kind": "repository_file",
+      "reason": "repository_file_stream",
+      "source_page": "https://datadryad.org/dataset/doi:10.5061/dryad.2z34tmpvv?public=true",
+      "text": "UAV-Based_Signal_Data_Collected_at_Varying_Altitudes_and_Sampling_Rates_for_Wireless_Communication_Studies.zip",
+      "url": "https://datadryad.org/downloads/file_stream/3529043"
+    },
+    {
+      "kind": "repository_file",
+      "reason": "repository_file_stream",
+      "source_page": "https://datadryad.org/dataset/doi:10.5061/dryad.2z34tmpvv?public=true",
+      "text": "README.md",
+      "url": "https://datadryad.org/downloads/file_stream/3529045"
+    },
+    {
+      "kind": "repository_file",
+      "reason": "repository_file_stream",
+      "source_page": "https://datadryad.org/dataset/doi:10.5061/dryad.2z34tmpvv?public=true",
+      "text": "UAV-Based_Signal_Data_Collected_at_Varying_Altitudes_and_Sampling_Rates_for_Wireless_Communication_Studies.zip",
+      "url": "https://datadryad.org/downloads/file_stream/3965303"
+    },
+    {
+      "kind": "repository_file",
+      "reason": "repository_file_stream",
+      "source_page": "https://datadryad.org/dataset/doi:10.5061/dryad.2z34tmpvv?public=true",
+      "text": "README.md",
+      "url": "https://datadryad.org/downloads/file_stream/3965306"
+    }
+  ],
+  "page_errors": {},
+  "pages_scanned": [
+    "https://aerpaw.org/dataset-type/i-q-dataset/",
+    "https://aerpaw.org/experiments/datasets/",
+    "https://aerpaw.org/dataset/uav-based-signal-data-collected-at-varying-altitudes-and-sampling-rates-for-wireless-communication-studies/",
+    "https://datadryad.org/dataset/doi:10.5061/dryad.2z34tmpvv?public=true",
+    "https://aerpaw.org/dataset/april-2022-lte-i-q-measurements-at-multiple-uav-heights/",
+    "https://aerpaw.org/dataset/gnu-radio-based-air-to-ground-channel-sounding-data/",
+    "https://aerpaw.org/dataset/iq-data-for-a-given-tx-rx-beam-index-pair-for-link-level-analysis-in-the-60-ghz-band-updating/",
+    "https://aerpaw.org/dataset/dataset-30-uav-based-wireless-usrp-and-lora-measurements-from-aerpaw-autonomous-data-mule-aadm-challenge-in-digital-twin-and-real-world-environments/",
+    "https://aerpaw.org/dataset/dataset-29-air-corridors-emulation/",
+    "https://aerpaw.org/dataset/multi-modal-rf-sensor-and-radar-dataset-for-uav-tracking/",
+    "https://aerpaw.org/dataset/dataset-27-aerpaw-helikite-spectrum-measurements-at-packapalooza-festival-in-august-2025/",
+    "https://aerpaw.org/dataset/dataset-25-android-based-public-4g-lte-measurements-from-a-tethered-helikite/",
+    "https://aerpaw.org/dataset/dataset-24-android-based-4g-lte-measurements-for-semi-circular-uav-trajectory-around-a-private-aerpaw-base-station/",
+    "https://aerpaw.org/dataset/dataset-23-android-based-4g-lte-5g-nr-and-throughput-measurements-for-two-sweeps-of-a-uav-near-a-private-aerpaw-base-station/",
+    "https://aerpaw.org/dataset/dataset-22-android-based-4g-lte-measurements-for-semi-circular-uav-trajectory-around-a-private-aerpaw-base-station/",
+    "https://aerpaw.org/dataset/lte-and-wifi-nc-state-campus-indoor-outdoor-signal-strength-dataset/",
+    "https://aerpaw.org/dataset/aerpaw-ericsson-5g-uav-experiment/",
+    "https://aerpaw.org/dataset/flypaw-optimized-route-planning-for-scientific-uav-missions/",
+    "https://aerpaw.org/dataset/lorawan-gateway-performance-and-vehicle-tracking-data/",
+    "https://aerpaw.org/dataset/aerpaw-rf-sensor-measurements-with-uav-july-2024/",
+    "https://aerpaw.org/dataset/aerpaw-helikite-spectrum-measurements-at-lake-wheeler-site-in-august-2024/",
+    "https://aerpaw.org/dataset/aerpaw-helikite-spectrum-measurements-at-packapalooza-festival-in-aug-2024/",
+    "https://aerpaw.org/dataset/aerpaw-find-a-rover-afar-challenge-in-december-2023/",
+    "https://aerpaw.org/dataset/august-2023-helikite-spectrum-measurements-packapalooza/",
+    "https://aerpaw.org/dataset/experimental-study-of-outdoor-uav-localization-and-tracking-using-passive-rf-sensing/"
+  ],
+  "source": "aerpaw",
+  "source_spec": {
+    "discovery_urls": [
+      "https://aerpaw.org/dataset-type/i-q-dataset/",
+      "https://aerpaw.org/experiments/datasets/",
+      "https://aerpaw.org/dataset/uav-based-signal-data-collected-at-varying-altitudes-and-sampling-rates-for-wireless-communication-studies/",
+      "https://datadryad.org/dataset/doi:10.5061/dryad.2z34tmpvv?public=true",
+      "https://aerpaw.org/dataset/april-2022-lte-i-q-measurements-at-multiple-uav-heights/"
+    ],
+    "download_urls": [],
+    "license": "Check dataset page",
+    "measured": true,
+    "name": "aerpaw",
+    "notes": "Measured UAV/RF datasets from the AERPAW platform.",
+    "task": "wireless_environment",
+    "url": "https://aerpaw.org/dataset-type/i-q-dataset/"
+  }
+}

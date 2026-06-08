@@ -1,0 +1,123 @@
+{
+  "downloadable_count": 0,
+  "generated_at_utc": "2026-06-08T21:57:11.292632+00:00",
+  "links": [
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://github.com/axdy/rfsoc_quant_amc",
+      "text": "doi:10.1109/OJCAS.2024.3509627",
+      "url": "https://doi.org/10.1109/OJCAS.2024.3509627"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://pureportal.strath.ac.uk/en/datasets/deeprfsoc-dataset-for-modulation-classification/",
+      "text": "10.15129/95f907fb-4cb2-4365-93ac-c36165053999",
+      "url": "https://doi.org/10.15129/95f907fb-4cb2-4365-93ac-c36165053999"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://github.com/axdy/rfsoc_quant_amc",
+      "text": "doi:10.48730/4b4r-2d95",
+      "url": "https://doi.org/10.48730/4b4r-2d95"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "github_release_page",
+      "source_page": "https://github.com/axdy/rfsoc_quant_amc",
+      "text": "Version 0.1.0 Latest Oct 15, 2025",
+      "url": "https://github.com/axdy/rfsoc_quant_amc/releases/tag/v0.1.0"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://pureportal.strath.ac.uk/en/datasets/deeprfsoc-dataset-for-modulation-classification/",
+      "text": "Datasets",
+      "url": "https://pureportal.strath.ac.uk/en/datasets/"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://pureportal.strath.ac.uk/en/datasets/deeprfsoc-dataset-for-modulation-classification/",
+      "text": "Overview",
+      "url": "https://pureportal.strath.ac.uk/en/datasets/deeprfsoc-dataset-for-modulation-classification/"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://pureportal.strath.ac.uk/en/datasets/deeprfsoc-dataset-for-modulation-classification/",
+      "text": "Projects (1)",
+      "url": "https://pureportal.strath.ac.uk/en/datasets/deeprfsoc-dataset-for-modulation-classification/projects/"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://pureportal.strath.ac.uk/en/datasets/deeprfsoc-dataset-for-modulation-classification/",
+      "text": "1",
+      "url": "https://pureportal.strath.ac.uk/en/datasets/deeprfsoc-dataset-for-modulation-classification/projects/?status=FINISHED"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://pureportal.strath.ac.uk/en/datasets/deeprfsoc-dataset-for-modulation-classification/",
+      "text": "Research output (2)",
+      "url": "https://pureportal.strath.ac.uk/en/datasets/deeprfsoc-dataset-for-modulation-classification/publications/"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://pureportal.strath.ac.uk/en/datasets/deeprfsoc-dataset-for-modulation-classification/",
+      "text": "1",
+      "url": "https://pureportal.strath.ac.uk/en/datasets/deeprfsoc-dataset-for-modulation-classification/publications/?type=%2Fdk%2Fatira%2Fpure%2Fresearchoutput%2Fresearchoutputtypes%2Fcontributiontoconference%2Fpaper"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://pureportal.strath.ac.uk/en/datasets/deeprfsoc-dataset-for-modulation-classification/",
+      "text": "1",
+      "url": "https://pureportal.strath.ac.uk/en/datasets/deeprfsoc-dataset-for-modulation-classification/publications/?type=%2Fdk%2Fatira%2Fpure%2Fresearchoutput%2Fresearchoutputtypes%2Fcontributiontojournal%2Farticle"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://pureportal.strath.ac.uk/en/datasets/deeprfsoc-dataset-for-modulation-classification/",
+      "text": "",
+      "url": "https://twitter.com/intent/tweet?url=https://pureportal.strath.ac.uk/en/datasets/deeprfsoc-dataset-for-modulation-classification/%3Futm_source%3Dtwitter%26utm_medium%3Dsocial%26utm_campaign%3Dsharelink&text=Check+out+this+dataset+at+University+of+Strathclyde%3A+DeepRFSoC%3A+Dataset+for+Modulation+Classification"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://pureportal.strath.ac.uk/en/datasets/deeprfsoc-dataset-for-modulation-classification/",
+      "text": "",
+      "url": "https://www.facebook.com/sharer.php?u=https://pureportal.strath.ac.uk/en/datasets/deeprfsoc-dataset-for-modulation-classification/%3Futm_source%3Dfacebook%26utm_medium%3Dsocial%26utm_campaign%3Dsharelink&p[summary]=Check+out+this+dataset+at+University+of+Strathclyde%3A+DeepRFSoC%3A+Dataset+for+Modulation+Classification"
+    },
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://pureportal.strath.ac.uk/en/datasets/deeprfsoc-dataset-for-modulation-classification/",
+      "text": "",
+      "url": "https://www.linkedin.com/shareArticle?mini=true&url=https://pureportal.strath.ac.uk/en/datasets/deeprfsoc-dataset-for-modulation-classification/%3Futm_source%3Dlinkedin%26utm_medium%3Dsocial%26utm_campaign%3Dsharelink&summary=Check+out+this+dataset+at+University+of+Strathclyde%3A+DeepRFSoC%3A+Dataset+for+Modulation+Classification"
+    }
+  ],
+  "page_errors": {},
+  "pages_scanned": [
+    "https://pureportal.strath.ac.uk/en/datasets/deeprfsoc-dataset-for-modulation-classification/",
+    "https://github.com/axdy/rfsoc_quant_amc"
+  ],
+  "source": "deeprfsoc",
+  "source_spec": {
+    "discovery_urls": [
+      "https://pureportal.strath.ac.uk/en/datasets/deeprfsoc-dataset-for-modulation-classification/",
+      "https://github.com/axdy/rfsoc_quant_amc"
+    ],
+    "download_urls": [],
+    "license": "Check publisher record",
+    "measured": true,
+    "name": "deeprfsoc",
+    "notes": "RFSoC-transmitted and recorded I/Q samples for eight modulation classes.",
+    "task": "modulation",
+    "url": "https://pureportal.strath.ac.uk/en/datasets/deeprfsoc-dataset-for-modulation-classification/"
+  }
+}

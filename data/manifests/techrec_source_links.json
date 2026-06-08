@@ -1,0 +1,22 @@
+{
+  "downloadable_count": 0,
+  "generated_at_utc": "2026-06-08T21:55:15.507451+00:00",
+  "links": [],
+  "page_errors": {},
+  "pages_scanned": [
+    "https://www.selectdataset.com/dataset/7fff3774aeaade00bf761667dd2bef7b"
+  ],
+  "source": "techrec",
+  "source_spec": {
+    "discovery_urls": [
+      "https://www.selectdataset.com/dataset/7fff3774aeaade00bf761667dd2bef7b"
+    ],
+    "download_urls": [],
+    "license": "Check dataset page",
+    "measured": true,
+    "name": "techrec",
+    "notes": "Over-the-air LTE, Wi-Fi, and DVB-T I/Q captures.",
+    "task": "wireless_technology",
+    "url": "https://www.selectdataset.com/dataset/7fff3774aeaade00bf761667dd2bef7b"
+  }
+}

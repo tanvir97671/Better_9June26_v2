@@ -1,0 +1,41 @@
+seed: 2026
+run_name: realrf_fm_local_smoke
+
+data:
+  manifest_path: data/manifests/realrf_1pct.csv
+  signal_length: 1024
+  num_workers: 0
+  pin_memory: false
+  strict_measured_only: true
+  require_splits: [train, val, test]
+
+model:
+  embed_dim: 64
+  raw_patch_size: 16
+  depth: 2
+  num_heads: 4
+  dropout: 0.1
+  mask_ratio: 0.3
+  spec_n_fft: 64
+  spec_hop_length: 32
+  spec_patch: [8, 4]
+  projection_dim: 32
+
+training:
+  task: pretrain
+  batch_size: 2
+  epochs: 1
+  max_steps: 2
+  lr: 0.0003
+  weight_decay: 0.01
+  gradient_clip_val: 1.0
+  precision: 32-true
+  fabric: auto
+  compile: false
+  auto_batch_size: false
+  log_every_n_steps: 1
+
+metrics:
+  output_dir: runs
+  tensorboard: false
+  wandb: auto

@@ -1,0 +1,11 @@
+{
+  "classification_row_count": 0,
+  "metrics_row_count": 0,
+  "outputs": {
+    "all_metrics": "runs\\paper_tables\\all_metrics.csv",
+    "classification_by_class": "runs\\paper_tables\\classification_by_class.csv",
+    "run_summaries": "runs\\paper_tables\\run_summaries.csv"
+  },
+  "run_count": 0,
+  "runs_dir": "runs"
+}

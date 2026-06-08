@@ -1,0 +1,47 @@
+seed: 2026
+run_name: realrf_fm_l40s_classification_1pct
+
+data:
+  manifest_path: data/manifests/realrf_1pct.csv
+  signal_length: 1024
+  num_workers: 8
+  pin_memory: true
+  strict_measured_only: true
+  require_splits: [train, val, test]
+
+model:
+  embed_dim: 256
+  raw_patch_size: 16
+  depth: 8
+  num_heads: 8
+  dropout: 0.1
+  mask_ratio: 0.35
+  spec_n_fft: 128
+  spec_hop_length: 32
+  spec_patch: [8, 4]
+  projection_dim: 128
+
+training:
+  task: classification
+  batch_size: 512
+  epochs: 15
+  max_steps: null
+  lr: 0.0001
+  weight_decay: 0.01
+  gradient_clip_val: 1.0
+  precision: bf16-mixed
+  fabric: auto
+  compile: true
+  auto_batch_size: true
+  target_vram_utilization: 0.88
+  max_batch_size: 4096
+  accumulate_grad_batches: 1
+  pretrained_checkpoint: auto
+  freeze_backbone: false
+  log_every_n_steps: 25
+  save_every_n_epochs: 1
+
+metrics:
+  output_dir: runs
+  tensorboard: true
+  wandb: auto

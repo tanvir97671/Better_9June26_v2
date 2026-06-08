@@ -1,0 +1,92 @@
+{
+  "configs": {
+    "configs/lightning_l40s_1pct.yaml": {
+      "batch_size": 256,
+      "precision": "bf16-mixed",
+      "require_splits": [
+        "train",
+        "val",
+        "test"
+      ],
+      "task": "pretrain"
+    },
+    "configs/lightning_l40s_classification_1pct.yaml": {
+      "batch_size": 512,
+      "precision": "bf16-mixed",
+      "require_splits": [
+        "train",
+        "val",
+        "test"
+      ],
+      "task": "classification"
+    },
+    "configs/local_smoke.yaml": {
+      "batch_size": 2,
+      "precision": "32-true",
+      "require_splits": [
+        "train",
+        "val",
+        "test"
+      ],
+      "task": "pretrain"
+    }
+  },
+  "dependencies": {
+    "h5py": false,
+    "lightning": false,
+    "numpy": true,
+    "scipy": false,
+    "tensorboard": false,
+    "torch": false,
+    "yaml": false
+  },
+  "disk": {
+    "free_gb": 119.18796920776367,
+    "min_free_gb": 5.0,
+    "path": "C:\\Users\\TanvirH\\Documents\\Better_9June26_v2",
+    "total_gb": 476.93749618530273
+  },
+  "errors": [],
+  "note": "This check does not download datasets, create synthetic data, import torch training modules, or run GPU work.",
+  "platform": "Windows-11-10.0.22621-SP0",
+  "python": "3.12.13",
+  "source_reports": {
+    "data\\manifests\\aerpaw_source_links.json": {
+      "downloadable_count": 4,
+      "excluded_count": 2,
+      "page_error_count": 0,
+      "source": "aerpaw"
+    },
+    "data\\manifests\\caez_source_links.json": {
+      "downloadable_count": 4,
+      "excluded_count": 0,
+      "page_error_count": 0,
+      "source": "caez"
+    },
+    "data\\manifests\\deeprfsoc_source_links.json": {
+      "downloadable_count": 0,
+      "excluded_count": 0,
+      "page_error_count": 0,
+      "source": "deeprfsoc"
+    },
+    "data\\manifests\\migou_mod_source_links.json": {
+      "downloadable_count": 1,
+      "excluded_count": 0,
+      "page_error_count": 0,
+      "source": "migou_mod"
+    },
+    "data\\manifests\\rf_matid_source_links.json": {
+      "downloadable_count": 0,
+      "excluded_count": 0,
+      "page_error_count": 0,
+      "source": "rf_matid"
+    },
+    "data\\manifests\\techrec_source_links.json": {
+      "downloadable_count": 0,
+      "excluded_count": 0,
+      "page_error_count": 0,
+      "source": "techrec"
+    }
+  },
+  "valid": true
+}

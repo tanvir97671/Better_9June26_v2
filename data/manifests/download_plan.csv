@@ -1,0 +1,10 @@
+content_length_bytes,content_length_gb,content_type,filename,include_in_script,index,probe_error,report,skip_reason,source,target_dir,url
+122582807041,114.16413545701653,application/x-tar,caez_5g_dev_class.tar.zstd,False,0,,data\manifests\caez_source_links.json,larger_than_50_gb,caez,data\realrf_fm\raw\caez,https://iis-people.ee.ethz.ch/~caez/5g/caez_5g_dev_class.tar.zstd
+394335619982,367.2536648642272,application/x-tar,caez_5g_indoor.tar.zstd,False,1,,data\manifests\caez_source_links.json,larger_than_50_gb,caez,data\realrf_fm\raw\caez,https://iis-people.ee.ethz.ch/~caez/5g/caez_5g_indoor.tar.zstd
+352631367327,328.41355290915817,application/x-tar,caez_5g_outdoor.tar.zstd,False,2,,data\manifests\caez_source_links.json,larger_than_50_gb,caez,data\realrf_fm\raw\caez,https://iis-people.ee.ethz.ch/~caez/5g/caez_5g_outdoor.tar.zstd
+1933783040,1.8009757995605469,application/x-gzip,caez-wifi-indoor-Lshape.tar.gz,True,3,,data\manifests\caez_source_links.json,,caez,data\realrf_fm\raw\caez,https://iis-people.ee.ethz.ch/~caez/wifi/caez-wifi-indoor-Lshape.tar.gz
+,,,3529043,False,0,HTTP Error 403: Forbidden,data\manifests\aerpaw_source_links.json,probe_error,aerpaw,data\realrf_fm\raw\aerpaw,https://datadryad.org/downloads/file_stream/3529043
+,,,3529045,False,1,HTTP Error 403: Forbidden,data\manifests\aerpaw_source_links.json,probe_error,aerpaw,data\realrf_fm\raw\aerpaw,https://datadryad.org/downloads/file_stream/3529045
+,,,3965303,False,2,HTTP Error 403: Forbidden,data\manifests\aerpaw_source_links.json,probe_error,aerpaw,data\realrf_fm\raw\aerpaw,https://datadryad.org/downloads/file_stream/3965303
+,,,3965306,False,3,HTTP Error 403: Forbidden,data\manifests\aerpaw_source_links.json,probe_error,aerpaw,data\realrf_fm\raw\aerpaw,https://datadryad.org/downloads/file_stream/3965306
+1404373,0.0013079242780804634,application/zip,MIGOU-Supplementary-materials.zip,True,0,,data\manifests\migou_mod_source_links.json,,migou_mod,data\realrf_fm\raw\migou_mod,https://elb105.com/wp-content/uploads/2019/12/MIGOU-Supplementary-materials.zip

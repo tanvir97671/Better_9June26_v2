@@ -1,0 +1,30 @@
+{
+  "downloadable_count": 0,
+  "generated_at_utc": "2026-06-08T21:55:13.277939+00:00",
+  "links": [
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://ntumars.github.io/project/RFMatID/",
+      "text": "Dataset-HF",
+      "url": "https://huggingface.co/datasets/ntumars/RF-MatID/tree/main"
+    }
+  ],
+  "page_errors": {},
+  "pages_scanned": [
+    "https://ntumars.github.io/project/RFMatID/"
+  ],
+  "source": "rf_matid",
+  "source_spec": {
+    "discovery_urls": [
+      "https://ntumars.github.io/project/RFMatID/"
+    ],
+    "download_urls": [],
+    "license": "Check project page",
+    "measured": true,
+    "name": "rf_matid",
+    "notes": "Wide-band instrument-measured RF material identification dataset.",
+    "task": "material_id",
+    "url": "https://ntumars.github.io/project/RFMatID/"
+  }
+}

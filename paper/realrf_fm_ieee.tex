@@ -1,0 +1,99 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{cite}
+\usepackage{graphicx}
+\usepackage{url}
+
+\title{RealRF-FM: Data-Efficient Foundation Modeling for Measured RF Communication Signals}
+
+\author{
+\IEEEauthorblockN{Tanvir Research Team}
+\IEEEauthorblockA{Independent Research\\
+Email: replace-with-author-email}
+}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Foundation models for radio-frequency (RF) signals have recently shown promise for spectrum management, channel representation, and wireless signal recognition. However, many reported benchmarks still depend heavily on synthetic, simulated, or ray-traced corpora, making it difficult to assess data efficiency on measured over-the-air captures. This paper presents RealRF-FM, a dual-view self-supervised foundation model trained on deterministic one-percent subsets of public measured RF datasets. RealRF-FM combines raw in-phase/quadrature (I/Q) windows with short-time Fourier transform views and optimizes masked I/Q reconstruction, masked spectrogram reconstruction, and cross-view contrastive alignment. The pipeline includes strict measured-only manifests, source hashes, reproducible split generation, local metric export, and GPU-aware training for a single NVIDIA L40S. Final numerical results will be inserted after the Lightning AI measured-data runs complete.
+\end{abstract}
+
+\begin{IEEEkeywords}
+RF machine learning, foundation models, self-supervised learning, modulation classification, measured datasets, I/Q signals.
+\end{IEEEkeywords}
+
+\section{Introduction}
+Deep learning for communication signals is moving from task-specific classifiers toward transferable foundation models. SpectrumFM combines masked reconstruction and next-slot prediction for I/Q spectrum tasks \cite{zhou2025spectrumfm}. ContraWiMAE joins masked autoencoding with wireless-aware contrastive learning for channel representation \cite{guler2025contrawimae}. TS-DDAE emphasizes temporal-spectral pre-training for wireless signal recognition \cite{liu2026tsddae}. LWM-Spectro extends masked spectrogram modeling and contrastive learning to wireless baseband spectrograms \cite{kim2026lwmspectro}. These works motivate a measured-data variant that tests whether a compact foundation pipeline can transfer across real RF captures with only one percent of available samples.
+
+The central claim of this work is not that synthetic benchmarks are unimportant; rather, the main claim is that measured-only, data-efficient pre-training is a stricter and more deployment-relevant experimental protocol. RealRF-FM therefore excludes RadioML, HisarMod, RadChar, DeepMIMO, ray-traced data, generated data, and AWGN-persisted synthetic data from main results.
+
+\section{Measured Dataset Protocol}
+The main experimental pool contains public measured datasets: MIGOU-MOD \cite{migoumod}, DeepRFSoC \cite{deeprfsoc}, CAEZ 5G/Wi-Fi \cite{caez}, AERPAW measured RF datasets \cite{aerpaw}, and optional RF-MatID transfer \cite{chen2026rfmatid}. Each source is indexed into a common manifest schema with fields for source URL, license, split, task, label, file path, byte hash, sample offset, and measured/synthetic flags.
+
+For datasets with official train/test splits, RealRF-FM samples one percent from each split stratified by label and then carves a deterministic validation subset from sampled training records when the provider has no validation split. For datasets without official splits, RealRF-FM samples one percent first and then applies a deterministic 70/15/15 train/validation/test split.
+
+\begin{table}[t]
+\caption{Measured Dataset Summary}
+\label{tab:datasets}
+\centering
+\begin{tabular}{lrrrr}
+\toprule
+Source & Train & Val & Test & Labels \\
+\midrule
+\multicolumn{5}{c}{Insert from \texttt{runs/paper\_tables/dataset\_by\_source.csv}.} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{RealRF-FM Model}
+Given a measured I/Q window $\mathbf{x}\in\mathbb{R}^{2\times L}$, RealRF-FM forms two views: raw temporal I/Q patches and an STFT magnitude spectrogram. A shared training step optimizes
+\begin{equation}
+\mathcal{L} =
+\lambda_{\mathrm{iq}}\mathcal{L}_{\mathrm{iq}}
++ \lambda_{\mathrm{spec}}\mathcal{L}_{\mathrm{spec}}
++ \lambda_{\mathrm{ctr}}\mathcal{L}_{\mathrm{ctr}},
+\end{equation}
+where $\mathcal{L}_{\mathrm{iq}}$ reconstructs masked I/Q patches, $\mathcal{L}_{\mathrm{spec}}$ reconstructs masked spectrogram patches, and $\mathcal{L}_{\mathrm{ctr}}$ aligns raw and spectrogram embeddings for the same measured sample while separating other samples in the batch.
+
+\section{Training System}
+The implementation targets a single NVIDIA L40S on Lightning AI. The default GPU run uses BF16 mixed precision, TF32 matrix multiplication, fused AdamW when supported, gradient clipping, optional Lightning Fabric, optional \texttt{torch.compile}, and an automatic batch-size probe targeting high VRAM utilization. The probe uses an actual measured manifest sample rather than a synthetic stored dataset. All metrics are written locally as JSONL, CSV, TensorBoard logs, summary JSON, classification reports, confusion matrices, environment reports, GPU memory profiles, manifest hashes, and source snapshots. Weights and Biases logging is optional and activates only when \texttt{WANDB\_API\_KEY} is present.
+
+\section{Experiments}
+The pre-training task uses all selected measured one-percent sources. Downstream evaluation uses modulation classification for MIGOU-MOD and DeepRFSoC, wireless environment or technology classification for AERPAW/TechRec-compatible captures, and optional transfer/OOD evaluation on CAEZ or RF-MatID.
+
+\begin{table}[t]
+\caption{Downstream Classification Results}
+\label{tab:classification}
+\centering
+\begin{tabular}{lrrr}
+\toprule
+Dataset & Accuracy & Macro-F1 & Batch Size \\
+\midrule
+\multicolumn{4}{c}{Insert from \texttt{runs/paper\_tables/run\_summaries.csv}.} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Reproducibility}
+The full experiment can be reproduced with:
+\begin{enumerate}
+\item \texttt{python scripts/discover\_source\_links.py --source caez --follow-pages}
+\item \texttt{python scripts/prepare\_data.py --source caez --input-dir data/realrf\_fm/raw/caez --fraction 0.01 --extract-archives --cpu-only}
+\item \texttt{python scripts/merge\_manifests.py ... --strict-measured-only}
+\item \texttt{python scripts/check\_lightning\_env.py --expect-gpu L40S --strict-measured-only}
+\item \texttt{python scripts/train.py --config configs/lightning\_l40s\_1pct.yaml}
+\item \texttt{python scripts/train.py --config configs/lightning\_l40s\_classification\_1pct.yaml}
+\item \texttt{python scripts/summarize\_runs.py --runs-dir runs --out-dir runs/paper\_tables}
+\end{enumerate}
+
+\section{Conclusion}
+RealRF-FM provides a measured-only protocol and codebase for data-efficient RF foundation modeling. The final paper version will report completed Lightning AI L40S pre-training and downstream results, together with the exported manifests, source hashes, and local metric files.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\end{document}

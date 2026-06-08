@@ -1,0 +1,39 @@
+{
+  "downloadable_count": 1,
+  "generated_at_utc": "2026-06-08T21:55:17.798804+00:00",
+  "links": [
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://data.mendeley.com/datasets/fkwr8mzndr/1",
+      "text": "Skip to main content",
+      "url": "https://data.mendeley.com/datasets/fkwr8mzndr/1"
+    },
+    {
+      "kind": "repository_file",
+      "reason": "data_file_extension",
+      "source_page": "http://elb105.com/migou/",
+      "text": "HERE.",
+      "url": "https://elb105.com/wp-content/uploads/2019/12/MIGOU-Supplementary-materials.zip"
+    }
+  ],
+  "page_errors": {},
+  "pages_scanned": [
+    "https://data.mendeley.com/datasets/fkwr8mzndr/1",
+    "http://elb105.com/migou/"
+  ],
+  "source": "migou_mod",
+  "source_spec": {
+    "discovery_urls": [
+      "https://data.mendeley.com/datasets/fkwr8mzndr/1",
+      "http://elb105.com/migou/"
+    ],
+    "download_urls": [],
+    "license": "CC BY 4.0",
+    "measured": true,
+    "name": "migou_mod",
+    "notes": "Over-the-air I/Q measurements for 11 modulation classes.",
+    "task": "modulation",
+    "url": "https://data.mendeley.com/datasets/fkwr8mzndr/1"
+  }
+}

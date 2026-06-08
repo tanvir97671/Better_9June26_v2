@@ -1,0 +1,65 @@
+{
+  "downloadable_count": 4,
+  "generated_at_utc": "2026-06-08T21:09:41.666673+00:00",
+  "links": [
+    {
+      "kind": "dataset_page",
+      "reason": "dataset_repository_or_landing_page",
+      "source_page": "https://iip.ethz.ch/datasets/caez.html",
+      "text": "CAEZ Dataset License v1.0",
+      "url": "https://iip.ethz.ch/datasets/caez/caez-dataset-license"
+    },
+    {
+      "kind": "direct_download",
+      "reason": "catalogued_official_download",
+      "source_page": "https://iip.ethz.ch/datasets/caez.html",
+      "text": "",
+      "url": "https://iis-people.ee.ethz.ch/~caez/5g/caez_5g_dev_class.tar.zstd"
+    },
+    {
+      "kind": "direct_download",
+      "reason": "catalogued_official_download",
+      "source_page": "https://iip.ethz.ch/datasets/caez.html",
+      "text": "",
+      "url": "https://iis-people.ee.ethz.ch/~caez/5g/caez_5g_indoor.tar.zstd"
+    },
+    {
+      "kind": "direct_download",
+      "reason": "catalogued_official_download",
+      "source_page": "https://iip.ethz.ch/datasets/caez.html",
+      "text": "",
+      "url": "https://iis-people.ee.ethz.ch/~caez/5g/caez_5g_outdoor.tar.zstd"
+    },
+    {
+      "kind": "direct_download",
+      "reason": "catalogued_official_download",
+      "source_page": "https://iip.ethz.ch/datasets/caez.html",
+      "text": "",
+      "url": "https://iis-people.ee.ethz.ch/~caez/wifi/caez-wifi-indoor-Lshape.tar.gz"
+    }
+  ],
+  "page_errors": {},
+  "pages_scanned": [
+    "https://iip.ethz.ch/datasets/caez.html",
+    "https://iis-people.ee.ethz.ch/~caez/5g/csi_features/"
+  ],
+  "source": "caez",
+  "source_spec": {
+    "discovery_urls": [
+      "https://iip.ethz.ch/datasets/caez.html",
+      "https://iis-people.ee.ethz.ch/~caez/5g/csi_features/"
+    ],
+    "download_urls": [
+      "https://iis-people.ee.ethz.ch/~caez/5g/caez_5g_indoor.tar.zstd",
+      "https://iis-people.ee.ethz.ch/~caez/5g/caez_5g_outdoor.tar.zstd",
+      "https://iis-people.ee.ethz.ch/~caez/5g/caez_5g_dev_class.tar.zstd",
+      "https://iis-people.ee.ethz.ch/~caez/wifi/caez-wifi-indoor-Lshape.tar.gz"
+    ],
+    "license": "Check dataset page",
+    "measured": true,
+    "name": "caez",
+    "notes": "Real-world 5G NR and Wi-Fi CSI measurements from ETH Zurich.",
+    "task": "channel_or_device",
+    "url": "https://iip.ethz.ch/datasets/caez.html"
+  }
+}
